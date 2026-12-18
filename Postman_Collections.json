@@ -1,0 +1,352 @@
+{
+  "info": {
+    "name": "Controller layer - REST - CRUD",
+    "description": null,
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Task",
+      "item": [
+        {
+          "name": "add",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{Tasks7002}}/add",
+              "protocol": "",
+              "host": [
+                "{{Tasks7002}}"
+              ],
+              "path": [
+                "add"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": \"T0000\",\n  \"title\": \"newTask\",\n  \"description\": \"test application\",\n  \"status\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "displayAllTasks",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{Tasks7002}}/displayalltasks",
+              "protocol": "",
+              "host": [
+                "{{Tasks7002}}"
+              ],
+              "path": [
+                "displayalltasks"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "updateTaskById",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{Tasks7002}}/updatebyid/T00002",
+              "protocol": "",
+              "host": [
+                "{{Tasks7002}}"
+              ],
+              "path": [
+                "updatebyid",
+                "T00002"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n\"title\": \"task updated\",\n  \"description\": \"test application new desc\",\n  \"status\": \"done\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "deleteTaskById",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{Tasks7002}}/deletetaskbyid/T00003",
+              "protocol": "",
+              "host": [
+                "{{Tasks7002}}"
+              ],
+              "path": [
+                "deletetaskbyid",
+                "T00003"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "updateTaskStatusById",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{Tasks7002}}/changestatus/T00003/done",
+              "protocol": "",
+              "host": [
+                "{{Tasks7002}}"
+              ],
+              "path": [
+                "changestatus",
+                "T00003",
+                "done"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "searchbytitle",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{Tasks7002}}/searchbytitle/newTask1",
+              "protocol": "",
+              "host": [
+                "{{Tasks7002}}"
+              ],
+              "path": [
+                "searchbytitle",
+                "newTask1"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bank",
+      "item": [
+        {
+          "name": "addCustomer",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{Bank7003}}/addcustomer",
+              "protocol": "",
+              "host": [
+                "{{Bank7003}}"
+              ],
+              "path": [
+                "addcustomer"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": \"B10000\",\n  \"userName\": \"user\",\n  \"balance\": 5000\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "displayCustomers",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{Bank7003}}/displayallcustomers",
+              "protocol": "",
+              "host": [
+                "{{Bank7003}}"
+              ],
+              "path": [
+                "displayallcustomers"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "updateCustomer",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{Bank7003}}/updatecustomer/B10000",
+              "protocol": "",
+              "host": [
+                "{{Bank7003}}"
+              ],
+              "path": [
+                "updatecustomer",
+                "B10000"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n  \"userName\": \"update userName\",\n  \"balance\": 856500.0\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "deleteCustomer",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{Bank7003}}/deletecustomer/B100002",
+              "protocol": "",
+              "host": [
+                "{{Bank7003}}"
+              ],
+              "path": [
+                "deletecustomer",
+                "B100002"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \n  \"userName\": \"update userName\",\n  \"balance\": 856500.0\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "deposit",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{Bank7003}}/deposit/B10000",
+              "protocol": "",
+              "host": [
+                "{{Bank7003}}"
+              ],
+              "path": [
+                "deposit",
+                "B10000"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n   \"balance\": 506325.50\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "withdraw",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "description": "",
+            "url": {
+              "raw": "{{Bank7003}}/withdraw/B100002",
+              "protocol": "",
+              "host": [
+                "{{Bank7003}}"
+              ],
+              "path": [
+                "withdraw",
+                "B100002"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n   \"balance\": 500\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "Tasks7002",
+      "value": "",
+      "type": "default"
+    },
+    {
+      "key": "Bank7003",
+      "value": "",
+      "type": "default"
+    }
+  ]
+}
