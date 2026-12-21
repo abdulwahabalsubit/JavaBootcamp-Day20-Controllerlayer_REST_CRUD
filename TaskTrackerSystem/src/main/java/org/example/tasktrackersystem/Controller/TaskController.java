@@ -15,11 +15,11 @@ public class TaskController {
 
     @PostMapping("/add")
     public ApiResponse add(@RequestBody Task task) {
-//        Task newTask = new Task(task.getId(), task.getTitle(), task.getDescription(), "new");
-//        tasks.add(newTask);
-        String status;
-        for (int i = 1; i < 11; i++) {
-            tasks.add(new Task(task.getId() + i, task.getTitle() + i, task.getDescription() + i, "new"));
+        Task newTask = new Task(task.getId(), task.getTitle(), task.getDescription(), "new");
+        tasks.add(newTask);
+//        String status;
+//        for (int i = 1; i < 11; i++) {
+//            tasks.add(new Task(task.getId() + i, task.getTitle() + i, task.getDescription() + i, "new"));
         }
         return new ApiResponse("task added successfully");
     }
